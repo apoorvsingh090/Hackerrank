@@ -1,0 +1,4 @@
+# compiled outputs
+*.o
+*.exe
+a.out
